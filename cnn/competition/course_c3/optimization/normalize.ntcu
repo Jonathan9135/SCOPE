@@ -1,0 +1,4 @@
+__global__ void normalize(float* input, float* output, float mean, float inv_std) {
+    int i = blockIdx.x * 32 + threadIdx.x;
+    if(i < 784) { output[i] = (input[i] - mean) * inv_std; }
+}

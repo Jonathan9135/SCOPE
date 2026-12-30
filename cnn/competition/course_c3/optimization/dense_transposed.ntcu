@@ -1,0 +1,10 @@
+// Matrix at weight[78:] transposed [108,10]; biases remain weight[1158:].
+__global__ void dense_transposed(float* input, float* weight, float* output) {
+    int k=threadIdx.x;
+    float sum=weight[1158+k];
+    for(int j=0;j<108;++j) {
+        float product=input[j]*weight[78+j*10+k];
+        sum=sum+product;
+    }
+    output[k]=sum;
+}

@@ -1,0 +1,27 @@
+cmake_minimum_required(VERSION 3.18)
+project(StudentCNN LANGUAGES CXX CUDA)
+
+foreach(target IN ITEMS train infer)
+    add_executable(${target} main.cu forward.cu train.cu infer.cu)
+    set_target_properties(${target} PROPERTIES CUDA_STANDARD 17 CUDA_STANDARD_REQUIRED ON CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON)
+    target_compile_options(${target} PRIVATE "$<$<COMPILE_LANGUAGE:CUDA>:-O3;--fmad=false>")
+endforeach()
+target_compile_definitions(train PRIVATE COURSE_TRAIN=1)
+target_compile_definitions(infer PRIVATE COURSE_INFER=1)
+
+# Developer-only probe. The submission targets above require no external sources.
+set(COURSE_GPU_TEST_SOURCE "" CACHE FILEPATH "Optional external gpu_tests.cu")
+if(COURSE_GPU_TEST_SOURCE)
+    add_executable(course_gpu_tests ${COURSE_GPU_TEST_SOURCE} forward.cu train.cu infer.cu)
+    target_include_directories(course_gpu_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+    set_target_properties(course_gpu_tests PROPERTIES CUDA_STANDARD 17 CUDA_STANDARD_REQUIRED ON CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON)
+    target_compile_options(course_gpu_tests PRIVATE "$<$<COMPILE_LANGUAGE:CUDA>:-O3;--fmad=false>")
+endif()
+
+set(COURSE_GUIDE_SOURCE "" CACHE FILEPATH "Optional external guide benchmark")
+if(COURSE_GUIDE_SOURCE)
+    add_executable(course_guide_benchmark ${COURSE_GUIDE_SOURCE} forward.cu)
+    target_include_directories(course_guide_benchmark PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+    set_target_properties(course_guide_benchmark PROPERTIES CUDA_STANDARD 17 CUDA_STANDARD_REQUIRED ON CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON)
+    target_compile_options(course_guide_benchmark PRIVATE "$<$<COMPILE_LANGUAGE:CUDA>:-O3;--fmad=false>")
+endif()

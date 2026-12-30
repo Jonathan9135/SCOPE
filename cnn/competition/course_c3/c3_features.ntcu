@@ -1,0 +1,28 @@
+// Same fixed 1x28x28 network as submission-label-fixed.zip.
+// 3 output channels, 5x5 convolution stride2, ReLU, maxpool2 stride2.
+// Separate FP32 multiply/add: the basic CUDA build uses --fmad=false.
+__global__ void c3_features(float* input, float* weight, float* output,
+                          float mean, float inv_std) {
+    int i = blockIdx.x * 32 + threadIdx.x;
+    if (i < 108) {
+        int channel = i / 36;
+        int py = (i / 6) % 6;
+        int px = i % 6;
+        float best = 0.0f;
+        for (int dy = 0; dy < 2; ++dy) {
+            for (int dx = 0; dx < 2; ++dx) {
+                float sum = weight[75 + channel];
+                for (int ky = 0; ky < 5; ++ky) {
+                    for (int kx = 0; kx < 5; ++kx) {
+                        int index = (py * 4 + dy * 2 + ky) * 28 + px * 4 + dx * 2 + kx;
+                        float value = (input[index] - mean) * inv_std;
+                        float product = value * weight[channel * 25 + ky * 5 + kx];
+                        sum = sum + product;
+                    }
+                }
+                if (sum > best) { best = sum; }
+            }
+        }
+        output[i] = best;
+    }
+}

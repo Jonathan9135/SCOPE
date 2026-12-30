@@ -1,0 +1,4 @@
+# Optional dependencies, tested on CPython 3.12. The default quick check uses none.
+numpy==2.3.5
+pandas==2.2.3
+reportlab==4.4.9

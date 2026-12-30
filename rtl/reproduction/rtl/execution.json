@@ -1,0 +1,16 @@
+{
+  "plan": "grid prog=program.hex seed=518106101 bw=1 ctas=1 ctaid0=0 nt=192 smem=256 stride=64 ncomp=0 lat=16:80 outs=8388608,12582912 shape=DOT\n",
+  "args": [
+    "+BONUS_B=0",
+    "+BONUS_MODE=1",
+    "+BONUS_STATS=1",
+    "+LOADER_PC_LO=0",
+    "+LOADER_PC_HI=88",
+    "+PHASE_BAR_PC=978",
+    "+PREFIX_BAR_PC=ffffffff",
+    "+NTH=0",
+    "+ACT=0",
+    "+TAIL=0",
+    "+SWITCH_H=0"
+  ]
+}

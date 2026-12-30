@@ -1,0 +1,82 @@
+\section{From Load Order to a Timing Guarantee}
+\label{s:timing}
+An active window takes 2,955 ticks longer than a blank. Loading it early lets computation overlap later reads. We show that active-first order suffices on every trace. We then construct delays that force this order, establishing the information requirement in Section~\ref{s:disc}.
+
+\subsection{What runs during a memory transfer}
+Each warp runs the same binary32 convolution (\problem) on a research version of NutShellGPU. One pipeline issues whole instructions whenever work is ready. One slot serves record loads. A rejected load costs four ticks and leaves a reservation, or ticket, until the warp gets the slot. The warp sleeps unless a wake coincides with rejection. At each wake the scheduler can pick any eligible ticket. An instruction waiting for an operand also sleeps. Before the barrier, foreground instructions take at most twelve ticks.
+
+Setup takes 166 ticks and the load instruction ten. Each record holds 25 normalized pixels in row-major order and seven copies of normalized zero (\blank). For a blank, the kernel returns the result for this constant input. The body through barrier arrival takes 70 ticks for a blank and 3,025 for an active window. After the barrier each warp needs 141 ticks and three stores. All schedules preserve arithmetic order and addresses.
+
+Each of the 32 transactions in a burst incurs an integer delay in $[16,h]$, where $h$ is the maximum delay. Acceptance costs one more tick. Delays vary independently, so burst $i$ can take any integer time $S_i$ from $544$ to $32(h+1)$. Let $Q_i=\sum_{j=1}^i S_j$ and let $V\ge306$ be the total service time of the 18 stores. Delays follow request numbers. Even a scheduler that knows them cannot obtain faster memory by reordering warps. We omit address effects in caches and DRAM.
+
+\subsection{Bounding the time left after each read}
+Write $z$ for the six activity flags in load order and $z^\downarrow$ for the same flags with the ones first. Let $A_i$ sum the body times from position $i$ through six. The fixed cost $K$ and remaining foreground work $W$ are
+\begin{align*}
+ K&=64\cdot6+2+166+60+6\cdot141+V+3,\\
+ W&=5\cdot166+A_1 .
+\end{align*}
+The terms of $K$ cover grid setup, the first prologue, six successful load instructions, post-barrier work, stores and grid completion. Even with the shortest stores, $K$ is 1,767 ticks.
+
+\begin{lemma}[Work and release bounds]\label{l:time}
+Every legal schedule with order $z$ takes at least
+\begin{equation}
+ L(z)=K+\max\{W,\ \max_i(Q_i+A_i-3i)\}.
+ \label{e:floor}
+\end{equation}
+In particular $\OPT\ge L(z^\downarrow)$. Suppose there are at most three candidates for the second load and each later choice is known from the replies at wake. The ticket policy below completes the order in at most
+\begin{equation}
+ U(z)=K+\max\{W+20,\ \max_i(Q_i+A_i+3+11(i-1))\}.
+ \label{e:upper}
+\end{equation}
+When $S_1\ge857$, replace $3i$ by $3(i-1)$ in~\eqref{e:floor} and $11(i-1)$ by $11\max(0,i-2)$ in~\eqref{e:upper}.
+\end{lemma}
+
+\begin{proof}
+\emph{Lower bound.} The pipeline needs $K+W$ ticks. For load $i$ selected at $g_i$, the last acknowledgment is due at $g_i+8+S_i$ and writeback one tick later. The eligibility test runs three ticks after selection and fails on the writeback tick. A register-port conflict can defer the write within an occupied instruction. The next successful load or first successful consumer can thus start at most three ticks early.
+
+When burst $i$ ends, bodies $i$ through six still need data. Allow three ticks of advance at each earlier handoff and once more at this cut, giving $-3i$ in~\eqref{e:floor}. Placing longer bodies first minimizes all suffixes $A_i$.
+
+\emph{Upper bound.} During the first burst prepare three tickets, including every candidate for the second load. Fill spare places with later warps. Three prologues and rejections fit even in the shortest burst, $3(166+4)=510<544$. After the second grant at most two tickets remain to prepare. Sleeping contenders already hold tickets.
+
+At each wake reserve the slot for the next warp in the order. While the slot is busy, run ready bodies and prepare missing tickets before retrying loads. An instruction in progress can delay dispatch by at most eleven ticks, including a deferred write. The pixel test has seven padding transactions between the last useful pixel and the end of the burst.
+
+Each initial rejection costs four ticks. With up to five tickets, this adds at most 20~ticks. We use \emph{waste} to mean an idle tick or a retry with no useful work available. With none, $K+W+20$ suffices. Otherwise consider the last waste, in burst $i$. All earlier bodies have reached the barrier and all later warps have finished setup and hold tickets. A rejection straddling nominal dispatch can run three ticks past it. Sleeping contenders keep their tickets. Add the remaining loads, the suffix of bodies and the work after the barrier. At most $i-1$ earlier handoffs incurred the eleven-tick delay, giving~\eqref{e:upper}.
+
+\emph{The first handoff.} While the first load holds the slot, all other prologues and possible rejections take at most $5\cdot166+6\cdot4=854$ ticks. If $S_1\ge857$, even the earliest advance requires a gap of 854 ticks. Keeping a candidate awake removes at least its own four-tick rejection from the bound. The first handoff therefore cannot start early. Under the ticket policy no foreground instruction remains at the first wake to delay it either.
+\end{proof}
+
+For active-first order the service terms in the two bounds differ by at most $3+55+18=76$ ticks and the work terms by 20. Even the smallest lower bound is at least $1767+6(544)+70-18=5083$. Hence $U/L\le5159/5083<1.02$. This proves sufficiency.
+
+\subsection{Delays that force active windows to go first}
+\begin{table}[t]
+\caption{Time bounds in ticks for $h=78$. The first burst takes 857 ticks, the next $k$ take 2,528 each and the rest take 544 each. Stores take minimum time. The last column gives the smallest lower bound over all orders that load a blank too soon.}
+\label{tab:witness}
+\centering\small
+\begin{tabular*}{.98\columnwidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+Weight $k$ & Sorted floor & Sorted upper & Wrong floor\\
+\midrule
+1&7,383&7,445&8,454\\
+2&9,367&9,429&10,909\\
+3&11,909&11,912&13,364\\
+4&14,864&14,867&15,819\\
+5&17,819&17,822&18,274\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{theorem}[Timing and load order]\label{t:transfer}
+For $h\ge78$, any policy meeting~\eqref{e:target} yields an active-first rule with the same hint length and observations. The ticket policy realizes the converse for the constructions above.
+\end{theorem}
+\begin{proof}
+For $k=3$ on the trace in Table~\ref{tab:witness}, active-first order takes at most 11,912 ticks. Any other class order needs at least 13,364, beyond the 2\% allowance. Evaluating Lemma~\ref{l:time} on at most twenty strings per weight gives the same separation for $k=1,\ldots,5$. On each corresponding trace the first $k$ loads must be active.
+
+The receiver cannot infer $k$ in time. Give equal bursts identical transaction timings by distributing excess delay in lane order, at most 62 ticks per lane. Use the trace with the most long bursts for every input. Through choice $k$, an input of weight $k$ gives the same hint and sees the same service times as in its own row. The receiver must still choose $k$ active windows. This common trace works for all weights, including zero and six. The upper bound gives the converse. All traces remain legal as $h$ grows.
+\end{proof}
+
+\begin{corollary}[Minimum hardware observation]\label{c:scope}
+Consider six $5\times5$ windows at stride two, $h=80$, a sender that sees only the support, and a deterministic receiver with class feedback. Four hint bits suffice for~\eqref{e:target} without an overlap test. Three bits require exactly one test, either $2\to1$ or $3\to4$. Two bits or fewer fail even if the receiver sees every returned pixel.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{t:transfer} lets us apply the ordering bounds. Class feedback alone requires eleven messages. With eight messages, Lemma~\ref{l:fixed} rules out eight of the ten directions. Table~\ref{tab:singleton} and its reflection cover the other two. Each branch has at most two outcomes, so the ticket policy applies. Theorem~\ref{t:inc} requires six messages even with full feedback.
+\end{proof}

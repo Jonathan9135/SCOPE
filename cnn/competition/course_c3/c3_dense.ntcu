@@ -1,0 +1,9 @@
+__global__ void c3_dense(float* input, float* weight, float* output) {
+    int k = threadIdx.x;
+    float sum = weight[1158 + k];
+    for (int j = 0; j < 108; ++j) {
+        float product = input[j] * weight[78 + k * 108 + j];
+        sum = sum + product;
+    }
+    output[k] = sum;
+}
