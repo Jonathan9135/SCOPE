@@ -1,0 +1,23 @@
+{
+  "mnasnet": {
+    "archive": "evidence/mnasnet.zip",
+    "archive_bytes": 108689103,
+    "entries": 8747,
+    "sha256": "01e13c793ea3a72ad85b01aeb984615475a6180ee687e07a356157fa8b4075b7",
+    "uncompressed_bytes": 135070377
+  },
+  "mnist": {
+    "archive": "evidence/mnist.zip",
+    "archive_bytes": 141930245,
+    "entries": 42615,
+    "sha256": "e578d00d0099bf7bf8eeced0b463e2a7f7fc2d03bbb67969688cf9228fbfe49c",
+    "uncompressed_bytes": 147813193
+  },
+  "theory": {
+    "archive": "evidence/theory.zip",
+    "archive_bytes": 208983366,
+    "entries": 5722,
+    "sha256": "7ba7b284fe88e370c3a07ddaac424c8c8c3c19bc7d0f1b5ed3efc2c0abf78f3f",
+    "uncompressed_bytes": 230636717
+  }
+}

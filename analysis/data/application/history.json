@@ -1,0 +1,36 @@
+[
+  {
+    "accuracy": 0.963,
+    "architecture": "final-basic-c3-stride2-v1",
+    "bitwise_logits_equal_reference": true,
+    "count": 10000,
+    "images_sha256": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7",
+    "labels_sha256": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2",
+    "model_sha256": "aa2496ab14479a7c88d7f2e7ba99a66a2bc2309a25a9a6d7575420e7e0ed3ff8",
+    "ntsim_sha256": "b3aecc06b88a2096eff5b75cb28f1362ff8a4993cd161d99336749a8110bdb33",
+    "offset": 0,
+    "original_sha256": "bf9cd5d7aaf65154129240ca86f2a4803bef5ef6604098a269d2322eccc71817",
+    "parameters": 1168,
+    "prediction_agreement": 1.0,
+    "reference_sha256": "d74d3e691e2b3581dcb41ad8d07140a73f8523f2e24f6b4a18a1eb2300f06795",
+    "total_cycles": 251430001,
+    "variant": "tile_native"
+  },
+  {
+    "accuracy": 0.963,
+    "architecture": "final-basic-c3-stride2-v1",
+    "batch": 16,
+    "count": 10000,
+    "emit_logits": false,
+    "images_sha256": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7",
+    "labels_sha256": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2",
+    "model_sha256": "aa2496ab14479a7c88d7f2e7ba99a66a2bc2309a25a9a6d7575420e7e0ed3ff8",
+    "ntsim_sha256": "2c983c144e008854727a0a86b967cab2de95b8536d1b1a30745de1ac7a8c8e93",
+    "offset": 0,
+    "original_sha256": "2523a3fe8ba7509e9e41c79b98624410cf8f8a46a6b3f1e0a99593fb9018d51e",
+    "parameters": 1168,
+    "prediction_agreement": 1.0,
+    "reference_sha256": "d74d3e691e2b3581dcb41ad8d07140a73f8523f2e24f6b4a18a1eb2300f06795",
+    "total_cycles": 10552120
+  }
+]

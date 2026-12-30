@@ -1,0 +1,16 @@
+{
+  "cycles": {
+    "overlap": 10552120,
+    "overlap_logits": 13527882,
+    "serial": 15164738,
+    "serial_logits": 18139812,
+    "tile_native": 251430001
+  },
+  "labels_correct": 9630,
+  "verified_logits_per_kernel": 100000,
+  "reference_sha256": "d74d3e691e2b3581dcb41ad8d07140a73f8523f2e24f6b4a18a1eb2300f06795",
+  "simulator_sha256": "352db7b64f43570063e3d26bbcb4844b82437127a196fd6e3a8f96639630e4a8",
+  "serial_over_overlap": 1.437127136537492,
+  "tile_native_over_overlap": 23.827439509785712,
+  "tile_native_over_overlap_with_logits": 18.586058113162135
+}

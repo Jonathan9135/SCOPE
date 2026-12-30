@@ -1,0 +1,27 @@
+{
+  "changes_in_order": 122124,
+  "changes_in_rank": 42307,
+  "different_order_signatures": 52,
+  "different_rank_signatures": 19,
+  "distinct_rank_but_tied": 22201,
+  "fixed_faster": 20106,
+  "fixed_slower": 0,
+  "forced_miss_rank_strings": [
+    "100010",
+    "110010",
+    "110100"
+  ],
+  "forced_miss_signatures": 6,
+  "images": 10000,
+  "muted_certified_miss": 20106,
+  "net_cycle_savings": 33734426,
+  "observed_positive_savings": [
+    1664,
+    2138,
+    2478
+  ],
+  "positions": 240000,
+  "same_active_sequence_after_order_change": 79817,
+  "same_ticks": 219894,
+  "static_comparison_non_ties": 0
+}

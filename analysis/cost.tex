@@ -1,0 +1,24 @@
+\section{The Hardware Cost of Saving One Bit}
+\label{s:cost}
+The sender already knows the six-bit activity mask. A shorter hint saves storage, but decoding it costs logic. The $2\to1$ detector compares fifteen pixels with normalized zero as W2 returns and ORs the results. Four rows of Table~\ref{tab:singleton} branch, so the three-bit design stores twelve orders. Four-bit static scheduling stores eleven.
+
+\begin{table}[t]
+\caption{SKY130 HD area ($\mu\mathrm{m}^2$) for each controller alone and with a 24-entry queue, packed or one byte per hint. Setup and hold slack (ns) refer to the controller alone at 20\,ns.}
+\label{tab:cost}
+\centering\small
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Design (bits) & Alone & Packed & Byte & Setup & Hold\\
+\midrule
+Mask (6) & 1,691.62 & 7,537.23 & 9,491.60 & 9.84 & 0.186\\
+Static (4) & 1,812.99 & 5,776.79 & 9,641.75 & 10.09 & 0.141\\
+SCOPE (3) & 2,083.25 & 5,136.18 & 9,902.00 & 9.55 & 0.124\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We used Yosys 0.38, ABC and OpenSTA 2.5.0 at 1.8\,V and $25^\circ$C, with ideal clocks, a 20\% I/O budget and no routed parasitics. The direct mask needs the least control logic. SCOPE's controller alone costs 14.91\% more area than four-bit static (Table~\ref{tab:cost}).
+
+\textbf{Packing the hints reverses the area comparison.} The 24 hints for one image occupy 72 bits with SCOPE, 96 with static and 144 with direct masks. With packed storage, SCOPE uses 11.09\% less area than static and 31.86\% less than direct masks. At one byte per hint it uses 2.70\% and 4.32\% more, respectively. All areas exclude the sender.
+
+The single-core replay uses an eight-bit port without a queue. That implementation therefore sees no storage saving. The area benefit requires a design that actually packs the hints.

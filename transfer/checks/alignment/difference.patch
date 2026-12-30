@@ -1,0 +1,20 @@
+--- original/dispatch.sv
++++ aligned/dispatch.sv
+@@ -24,14 +24,14 @@
+     reg [31:0] config_row;
+     always @* begin
+         case (word_reg)
+-            3'd0: config_row=32'h21510432;
++            3'd0: config_row=32'h21510423;
+             3'd1: config_row=32'hff210543;
+             3'd2: config_row=32'hff521043;
+-            3'd3: config_row=32'h21103245;
++            3'd3: config_row=32'h21103425;
+             3'd4: config_row=32'hff321405;
+             3'd5: config_row=32'hff432510;
+             3'd6: config_row=32'h21541320;
+-            3'd7: config_row=32'h21410352;
++            3'd7: config_row=32'h21410325;
+             default: config_row=32'hffffffff;
+         endcase
+     end

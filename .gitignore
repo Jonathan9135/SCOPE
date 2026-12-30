@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+/results/
+/build/
+/evidence/
+/SCOPE-r11-Data*
+/rtl/trial01/setup/t10k-*.gz
+/cnn/cuda/build/
+/controller/c6_*/

@@ -1,0 +1,51 @@
+{
+  "cases": 3068,
+  "certified_misses": {
+    "fixed": 0,
+    "muted": 511,
+    "static": 0
+  },
+  "cycle_reduction_percent": "2.20895929",
+  "fixed_vs_muted_counts": {
+    "costs": 6,
+    "saves": 539,
+    "ties": 2523
+  },
+  "groups": {
+    "canonical": 1920,
+    "natural": 1118,
+    "pair": 30
+  },
+  "muted_over_fixed": "1.0225885651",
+  "primary_launches": 9204,
+  "profile_10_targeted_sites": 1120,
+  "records_sha256": "792063987688612a135989b065e3104df21c77eb44c41d5c6f6a696028e63891",
+  "rtl_cycles": {
+    "fixed": 45934746,
+    "muted": 46972346,
+    "static": 45934786
+  },
+  "scope": "Matched RTL grid cycles. Excludes host work and reverse repeats. Targeted case mix.",
+  "speedup_definition": "sum of muted RTL cycles divided by sum of fixed RTL cycles",
+  "static_minus_fixed_cycle_histogram": {
+    "0": 3060,
+    "5": 8
+  },
+  "static_minus_fixed_total_cycles": 40,
+  "targeted_by_support": {
+    "001101": {
+      "fixed_cycles_each": 11909,
+      "muted_cycles_each": 11909,
+      "muted_over_fixed": "1.0000000000",
+      "sites": 694,
+      "static_cycles_each": 11909
+    },
+    "011001": {
+      "fixed_cycles_each": 11909,
+      "muted_cycles_each": 14047,
+      "muted_over_fixed": "1.1795280880",
+      "sites": 426,
+      "static_cycles_each": 11909
+    }
+  }
+}

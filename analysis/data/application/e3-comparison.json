@@ -1,0 +1,42 @@
+{
+  "arms": {
+    "fixed": {
+      "correct": 9630,
+      "equal_bytes": 410000,
+      "mismatched_bytes": 0,
+      "predictions": 10000,
+      "repacked_sha256": "2f1dfc01c89a1d1df15a0a2577b83ce0e596e6ecae01b409a1ccb9080cface73",
+      "scores": 100000
+    },
+    "muted": {
+      "correct": 9630,
+      "equal_bytes": 410000,
+      "mismatched_bytes": 0,
+      "predictions": 10000,
+      "repacked_sha256": "2f1dfc01c89a1d1df15a0a2577b83ce0e596e6ecae01b409a1ccb9080cface73",
+      "scores": 100000
+    },
+    "static": {
+      "correct": 9630,
+      "equal_bytes": 410000,
+      "mismatched_bytes": 0,
+      "predictions": 10000,
+      "repacked_sha256": "2f1dfc01c89a1d1df15a0a2577b83ce0e596e6ecae01b409a1ccb9080cface73",
+      "scores": 100000
+    }
+  },
+  "boundary": "Single-NSM RTL convolution and host tail. Historical E3 used a 16-NSM complete-network RTL run.",
+  "compared_bytes_per_arm": 410000,
+  "complete_records": 625,
+  "first": 0,
+  "images": 10000,
+  "last": 9999,
+  "record_images": 16,
+  "recorded_e3_reference_sha256": "2f1dfc01c89a1d1df15a0a2577b83ce0e596e6ecae01b409a1ccb9080cface73",
+  "reference_bytes": 410000,
+  "reference_cohort_sha256": "2f1dfc01c89a1d1df15a0a2577b83ce0e596e6ecae01b409a1ccb9080cface73",
+  "reference_first_record_sha256": "c9e56a18454c29998d8a7d107182b1f27dedd80795c43e035834eac7e7a211a0",
+  "reference_test_images": 10000,
+  "short_final_images": 0,
+  "source": "Archived E3 output format. Each group has class bytes followed by all score bytes. Short groups are unpadded."
+}

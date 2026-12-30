@@ -1,0 +1,178 @@
+{
+  "accuracy_percent": 96.3,
+  "arms": {
+    "fixed": {
+      "image": {
+        "miss": 0,
+        "pass": 10000,
+        "unresolved": 0
+      },
+      "images_with_site_miss": 0,
+      "images_with_site_miss_but_pass": 0,
+      "images_with_site_miss_but_unknown": 0,
+      "mean_per_image": 351357.6482,
+      "retries": 2063413,
+      "site": {
+        "miss": 0,
+        "pass": 240000,
+        "unresolved": 0
+      },
+      "ticks": 3513576482
+    },
+    "muted": {
+      "image": {
+        "miss": 1626,
+        "pass": 8322,
+        "unresolved": 52
+      },
+      "images_with_site_miss": 7415,
+      "images_with_site_miss_but_pass": 5737,
+      "images_with_site_miss_but_unknown": 52,
+      "mean_per_image": 354731.0908,
+      "retries": 2124887,
+      "site": {
+        "miss": 20106,
+        "pass": 219894,
+        "unresolved": 0
+      },
+      "ticks": 3547310908
+    },
+    "static": {
+      "image": {
+        "miss": 0,
+        "pass": 10000,
+        "unresolved": 0
+      },
+      "images_with_site_miss": 0,
+      "images_with_site_miss_but_pass": 0,
+      "images_with_site_miss_but_unknown": 0,
+      "mean_per_image": 351357.6482,
+      "retries": 2063413,
+      "site": {
+        "miss": 0,
+        "pass": 240000,
+        "unresolved": 0
+      },
+      "ticks": 3513576482
+    }
+  },
+  "bitwise_conv_values_per_arm": 4320000,
+  "bitwise_logits_per_arm": 100000,
+  "checkpoint_digest": "ea4a3677428b3735c5159d0a768e42aa1f5bb7a0c4f3131f164b3349e26a0cf7",
+  "comparisons": {
+    "muted": {
+      "example_greatest_saving": 265,
+      "example_least_saving": 4,
+      "images": {
+        "best": 19968,
+        "faster": 7415,
+        "slower": 0,
+        "tie": 2585,
+        "total_saved": 33734426,
+        "worst": 0
+      },
+      "mean_saved": 3373.4426,
+      "median_saved": 1664.0,
+      "q25_saved": 0.0,
+      "q75_saved": 4992.0,
+      "ratio": 1.0096011645606182,
+      "reduction_percent": 0.9509858840938111,
+      "site_delta_histogram": {
+        "0": 219894,
+        "1664": 19523,
+        "2138": 578,
+        "2478": 5
+      },
+      "sites": {
+        "best": 2478,
+        "faster": 20106,
+        "slower": 0,
+        "tie": 219894,
+        "total_saved": 33734426,
+        "worst": 0
+      }
+    },
+    "static": {
+      "example_greatest_saving": 0,
+      "example_least_saving": 0,
+      "images": {
+        "best": 0,
+        "faster": 0,
+        "slower": 0,
+        "tie": 10000,
+        "total_saved": 0,
+        "worst": 0
+      },
+      "mean_saved": 0.0,
+      "median_saved": 0.0,
+      "q25_saved": 0.0,
+      "q75_saved": 0.0,
+      "ratio": 1.0,
+      "reduction_percent": 0.0,
+      "site_delta_histogram": {
+        "0": 240000
+      },
+      "sites": {
+        "best": 0,
+        "faster": 0,
+        "slower": 0,
+        "tie": 240000,
+        "total_saved": 0,
+        "worst": 0
+      }
+    }
+  },
+  "correct": 9630,
+  "dataset": "MNIST official test prefix 0..9999",
+  "derived_files": {
+    "by_digit.csv": "00d1c331f70a14a5a8865ecd2b9a68ca21f98dd8e1978b7d8e0f38519fabd9db",
+    "images.csv": "780feaf1aa1fadfd57da44366b17afaa89f0163f5ae0b4f12e834c6be7aca23b",
+    "site_patterns.csv": "4b2932665de75160507481bfbfe36bb7050b6f58264546b74c9e0c3b25543c32",
+    "sites.csv.gz": "cd557e807aa006426b1062cb09bb159da248830e55ec15dd981d5e58e9397056"
+  },
+  "fp32_scores_sha256": "d74d3e691e2b3581dcb41ad8d07140a73f8523f2e24f6b4a18a1eb2300f06795",
+  "images": 10000,
+  "images_changing_order": 9955,
+  "images_changing_rank": 9231,
+  "incorrect": 370,
+  "launch_service": [
+    857,
+    2592,
+    2592,
+    2592,
+    544,
+    544
+  ],
+  "matched_predictions_per_arm": 10000,
+  "matched_sites": 240000,
+  "order_changes": 122124,
+  "primary": 720000,
+  "profile": 10,
+  "rank_changes": 42307,
+  "reference_predictions_sha256": "38d64dce423a50057c415b8a7ba3635e6d427d7a0b50a06a55176ff133a2399b",
+  "repeat": 720000,
+  "service": "H3",
+  "service_store_ticks": 306,
+  "sites_per_image": 24,
+  "source_lock": "09b2f0dd17ac3dcfb6a6ad5251d182399ff87b6444a0fdebe66395b02d1701cc",
+  "strata": {
+    "hit": {
+      "faster": 20106,
+      "slower": 0,
+      "tie": 102018
+    },
+    "miss": {
+      "faster": 0,
+      "slower": 0,
+      "tie": 70237
+    },
+    "unused": {
+      "faster": 0,
+      "slower": 0,
+      "tie": 47639
+    }
+  },
+  "verified_blocks": 2500,
+  "verified_forward_reverse": 720000,
+  "work_commits_per_arm": 270651216
+}

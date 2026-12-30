@@ -1,0 +1,553 @@
+{
+  "alignment": {
+    "aligned_margin": 396,
+    "aligned_reply": 2762,
+    "aligned_third": 3158,
+    "c2_tail": [
+      {
+        "accepted": 720,
+        "accepted_active_first": 720,
+        "best": 8995,
+        "k": 0,
+        "max_pass": 8995,
+        "min_fail": null,
+        "orders": 720,
+        "supports": 1
+      },
+      {
+        "accepted": 960,
+        "accepted_active_first": 240,
+        "best": 8995,
+        "k": 1,
+        "max_pass": 9004,
+        "min_fail": 10228,
+        "orders": 1440,
+        "supports": 2
+      },
+      {
+        "accepted": 1728,
+        "accepted_active_first": 288,
+        "best": 8995,
+        "k": 2,
+        "max_pass": 9121,
+        "min_fail": 10228,
+        "orders": 4320,
+        "supports": 6
+      },
+      {
+        "accepted": 1440,
+        "accepted_active_first": 360,
+        "best": 9004,
+        "k": 3,
+        "max_pass": 9121,
+        "min_fail": 10228,
+        "orders": 7200,
+        "supports": 10
+      },
+      {
+        "accepted": 528,
+        "accepted_active_first": 528,
+        "best": 9385,
+        "k": 4,
+        "max_pass": 9385,
+        "min_fail": 10233,
+        "orders": 7920,
+        "supports": 11
+      },
+      {
+        "accepted": 1440,
+        "accepted_active_first": 720,
+        "best": 10740,
+        "k": 5,
+        "max_pass": 10740,
+        "min_fail": 11588,
+        "orders": 4320,
+        "supports": 6
+      },
+      {
+        "accepted": 720,
+        "accepted_active_first": 720,
+        "best": 12095,
+        "k": 6,
+        "max_pass": 12095,
+        "min_fail": null,
+        "orders": 720,
+        "supports": 1
+      }
+    ],
+    "raw_replays": 12288,
+    "target": {
+      "aligned_fail": 0,
+      "answered": 85,
+      "equal": 52,
+      "faster": 76,
+      "n": 128,
+      "original_fail": 76,
+      "slower": 0
+    },
+    "words": {
+      "0": {
+        "aligned_prediction_fail": 0,
+        "before_fail": 16,
+        "direct_fail": 0,
+        "signatures": 16
+      },
+      "1": {
+        "aligned_prediction_fail": 0,
+        "before_fail": 0,
+        "direct_fail": 0,
+        "signatures": 12
+      },
+      "2": {
+        "aligned_prediction_fail": 0,
+        "before_fail": 0,
+        "direct_fail": 0,
+        "signatures": 4
+      },
+      "3": {
+        "aligned_prediction_fail": 0,
+        "before_fail": 56,
+        "direct_fail": 0,
+        "signatures": 56
+      },
+      "4": {
+        "aligned_prediction_fail": 0,
+        "before_fail": 0,
+        "direct_fail": 0,
+        "signatures": 14
+      },
+      "5": {
+        "aligned_prediction_fail": 0,
+        "before_fail": 0,
+        "direct_fail": 0,
+        "signatures": 13
+      },
+      "6": {
+        "aligned_prediction_fail": 0,
+        "before_fail": 0,
+        "direct_fail": 0,
+        "signatures": 9
+      },
+      "7": {
+        "aligned_prediction_fail": 0,
+        "before_fail": 4,
+        "direct_fail": 0,
+        "signatures": 4
+      }
+    },
+    "worst_aligned": {
+      "best": 8995,
+      "grid": 9004,
+      "signature": 96
+    }
+  },
+  "common": {
+    "modes": {
+      "0": {
+        "admitted": 12480,
+        "alone": 0,
+        "classes": 37,
+        "disjoint": 6,
+        "mismatch": 0,
+        "spans": {
+          "0 1": [
+            16625,
+            16625
+          ],
+          "1 0": [
+            17980,
+            17980
+          ],
+          "1 1": [
+            16625,
+            16625
+          ],
+          "2 0": [
+            17980,
+            17980
+          ],
+          "2 1": [
+            16625,
+            16625
+          ],
+          "3 0": [
+            17980,
+            17980
+          ],
+          "3 1": [
+            16625,
+            16625
+          ],
+          "4 0": [
+            17980,
+            17980
+          ],
+          "4 1": [
+            16625,
+            16625
+          ],
+          "5 0": [
+            17980,
+            17980
+          ],
+          "5 1": [
+            16625,
+            16625
+          ],
+          "6 1": [
+            17980,
+            17980
+          ]
+        },
+        "static_misses": 0
+      },
+      "1": {
+        "alone": 0,
+        "classes": 130,
+        "static_misses": 0
+      },
+      "2": {
+        "admitted": 7536,
+        "alone": 0,
+        "classes": 37,
+        "disjoint": 11,
+        "mismatch": 0,
+        "spans": {
+          "0 1": [
+            8995,
+            8995
+          ],
+          "1 0": [
+            10228,
+            10350
+          ],
+          "1 1": [
+            8995,
+            9004
+          ],
+          "2 0": [
+            10228,
+            11583
+          ],
+          "2 1": [
+            8995,
+            9121
+          ],
+          "3 0": [
+            10228,
+            11583
+          ],
+          "3 1": [
+            9004,
+            9121
+          ],
+          "4 0": [
+            10233,
+            11831
+          ],
+          "4 1": [
+            9385,
+            9385
+          ],
+          "5 0": [
+            11588,
+            11831
+          ],
+          "5 1": [
+            10740,
+            10740
+          ],
+          "6 1": [
+            12095,
+            12095
+          ]
+        },
+        "static_misses": 0
+      },
+      "3": {
+        "alone": 720,
+        "classes": 130,
+        "static_misses": 0
+      }
+    },
+    "static": {
+      "0": "012345",
+      "1": "012345",
+      "12": "235014",
+      "13": "230451",
+      "14": "123450",
+      "15": "012345",
+      "24": "340152",
+      "25": "340152",
+      "27": "340152",
+      "28": "234501",
+      "29": "230451",
+      "3": "012345",
+      "30": "123450",
+      "31": "012345",
+      "32": "501243",
+      "33": "501243",
+      "35": "501243",
+      "38": "125304",
+      "39": "501243",
+      "44": "235014",
+      "45": "235014",
+      "46": "125304",
+      "47": "235014",
+      "48": "450123",
+      "49": "450123",
+      "51": "450123",
+      "54": "124503",
+      "55": "501243",
+      "56": "345012",
+      "57": "345012",
+      "59": "345012",
+      "6": "123450",
+      "60": "234501",
+      "61": "230451",
+      "62": "123450",
+      "63": "230451",
+      "7": "012345"
+    }
+  },
+  "pairs": [
+    5760,
+    625,
+    432,
+    25
+  ],
+  "single_cached": {
+    "adjacent_equal_status_crossings": 240,
+    "eight": {
+      "best": 4911,
+      "entry": 0,
+      "images": 788,
+      "new_support": "000110",
+      "prior": [
+        "052314",
+        "052341",
+        "052413",
+        "052431",
+        "520314",
+        "520341",
+        "520413",
+        "520431"
+      ],
+      "sites": 1250,
+      "times": [
+        5058,
+        5058,
+        5058,
+        5058,
+        5053,
+        5053,
+        5053,
+        5053
+      ]
+    },
+    "first_four_then_fifth": [
+      {
+        "accepted": 576,
+        "best": 4911,
+        "entry": 0,
+        "images": 772,
+        "mask": "011000",
+        "max_pass": 4965,
+        "min_fail": 5043,
+        "primary": true,
+        "sites": 1274
+      },
+      {
+        "accepted": 576,
+        "best": 4911,
+        "entry": 0,
+        "images": 788,
+        "mask": "000110",
+        "max_pass": 4965,
+        "min_fail": 5043,
+        "primary": false,
+        "sites": 1250
+      },
+      {
+        "accepted": 360,
+        "best": 3556,
+        "entry": 0,
+        "images": 1953,
+        "mask": "000001",
+        "max_pass": 3610,
+        "min_fail": 3688,
+        "primary": true,
+        "sites": 6650
+      },
+      {
+        "accepted": 360,
+        "best": 3552,
+        "entry": 1,
+        "images": 1702,
+        "mask": "100000",
+        "max_pass": 3559,
+        "min_fail": 3639,
+        "primary": true,
+        "sites": 6398
+      },
+      {
+        "accepted": 576,
+        "best": 4911,
+        "entry": 0,
+        "images": 759,
+        "mask": "001100",
+        "max_pass": 4965,
+        "min_fail": 5043,
+        "primary": true,
+        "sites": 1198
+      }
+    ],
+    "first_swap": {
+      "alternative": "325014",
+      "best": 4907,
+      "entry": 1,
+      "mask": 3,
+      "order": "235014",
+      "original": 5011,
+      "swapped": 5004
+    },
+    "raster_parity": [
+      {
+        "choices": 36,
+        "classes": 56,
+        "order": "135024",
+        "value": 0
+      },
+      {
+        "choices": 32,
+        "classes": 74,
+        "order": "051324",
+        "value": 1
+      }
+    ],
+    "support_bits": [
+      [
+        {
+          "choices": 108,
+          "classes": 64,
+          "order": "135024",
+          "value": 0
+        },
+        {
+          "choices": 360,
+          "classes": 66,
+          "order": "012345",
+          "value": 1
+        }
+      ],
+      [
+        {
+          "choices": 36,
+          "classes": 54,
+          "order": "035124",
+          "value": 0
+        },
+        {
+          "choices": 468,
+          "classes": 76,
+          "order": "012345",
+          "value": 1
+        }
+      ],
+      [
+        {
+          "choices": 72,
+          "classes": 50,
+          "order": "035124",
+          "value": 0
+        },
+        {
+          "choices": 468,
+          "classes": 80,
+          "order": "012345",
+          "value": 1
+        }
+      ],
+      [
+        {
+          "choices": 72,
+          "classes": 54,
+          "order": "015234",
+          "value": 0
+        },
+        {
+          "choices": 468,
+          "classes": 76,
+          "order": "013245",
+          "value": 1
+        }
+      ],
+      [
+        {
+          "choices": 36,
+          "classes": 64,
+          "order": "025134",
+          "value": 0
+        },
+        {
+          "choices": 468,
+          "classes": 66,
+          "order": "014235",
+          "value": 1
+        }
+      ],
+      [
+        {
+          "choices": 108,
+          "classes": 56,
+          "order": "013245",
+          "value": 0
+        },
+        {
+          "choices": 360,
+          "classes": 74,
+          "order": "015234",
+          "value": 1
+        }
+      ]
+    ],
+    "triples": [
+      {
+        "min_common": 72,
+        "requirements": 130,
+        "triples": 357760
+      },
+      {
+        "min_common": 72,
+        "requirements": 37,
+        "triples": 7770
+      }
+    ]
+  },
+  "timing": {
+    "0": {
+      "arrival": 2586,
+      "direct": 732,
+      "gated": 2590,
+      "original": "234015"
+    },
+    "3": {
+      "arrival": 5188,
+      "direct": 3341,
+      "gated": 5194,
+      "original": "542301"
+    },
+    "6": {
+      "arrival": 2762,
+      "direct": 3158,
+      "gated": 3158,
+      "original": "023145"
+    },
+    "7": {
+      "arrival": 2586,
+      "direct": 732,
+      "gated": 2590,
+      "original": "253014"
+    }
+  }
+}

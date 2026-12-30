@@ -1,0 +1,315 @@
+{
+  "assignment_for_observed_supports": {
+    "000000": {
+      "hint": 0,
+      "lo": 11543,
+      "site_pass": true,
+      "static_upper": 11605
+    },
+    "000001": {
+      "hint": 0,
+      "lo": 11543,
+      "site_pass": true,
+      "static_upper": 11605
+    },
+    "000011": {
+      "hint": 0,
+      "lo": 11543,
+      "site_pass": true,
+      "static_upper": 11605
+    },
+    "000110": {
+      "hint": 0,
+      "lo": 11543,
+      "site_pass": true,
+      "static_upper": 11605
+    },
+    "000111": {
+      "hint": 0,
+      "lo": 11909,
+      "site_pass": true,
+      "static_upper": 11912
+    },
+    "001100": {
+      "hint": 1,
+      "lo": 11543,
+      "site_pass": true,
+      "static_upper": 11605
+    },
+    "001101": {
+      "hint": 1,
+      "lo": 11909,
+      "site_pass": true,
+      "static_upper": 11912
+    },
+    "001110": {
+      "hint": 2,
+      "lo": 11909,
+      "site_pass": true,
+      "static_upper": 11912
+    },
+    "001111": {
+      "hint": 0,
+      "lo": 14864,
+      "site_pass": true,
+      "static_upper": 14867
+    },
+    "011000": {
+      "hint": 3,
+      "lo": 11543,
+      "site_pass": true,
+      "static_upper": 11605
+    },
+    "011001": {
+      "hint": 3,
+      "lo": 11909,
+      "site_pass": true,
+      "static_upper": 11912
+    },
+    "011011": {
+      "hint": 3,
+      "lo": 14864,
+      "site_pass": true,
+      "static_upper": 14867
+    },
+    "011100": {
+      "hint": 4,
+      "lo": 11909,
+      "site_pass": true,
+      "static_upper": 11912
+    },
+    "011101": {
+      "hint": 1,
+      "lo": 14864,
+      "site_pass": true,
+      "static_upper": 14867
+    },
+    "011110": {
+      "hint": 2,
+      "lo": 14864,
+      "site_pass": true,
+      "static_upper": 14867
+    },
+    "011111": {
+      "hint": 0,
+      "lo": 17819,
+      "site_pass": true,
+      "static_upper": 17822
+    },
+    "100000": {
+      "hint": 5,
+      "lo": 11543,
+      "site_pass": true,
+      "static_upper": 11605
+    },
+    "100001": {
+      "hint": 5,
+      "lo": 11543,
+      "site_pass": true,
+      "static_upper": 11605
+    },
+    "100011": {
+      "hint": 5,
+      "lo": 11909,
+      "site_pass": true,
+      "static_upper": 11912
+    },
+    "100110": {
+      "hint": 0,
+      "lo": 11909,
+      "site_pass": false,
+      "static_upper": 13590
+    },
+    "100111": {
+      "hint": 0,
+      "lo": 14864,
+      "site_pass": true,
+      "static_upper": 14867
+    },
+    "101100": {
+      "hint": 1,
+      "lo": 11909,
+      "site_pass": false,
+      "static_upper": 13590
+    },
+    "101110": {
+      "hint": 2,
+      "lo": 14864,
+      "site_pass": true,
+      "static_upper": 14867
+    },
+    "101111": {
+      "hint": 0,
+      "lo": 17819,
+      "site_pass": true,
+      "static_upper": 17822
+    },
+    "110000": {
+      "hint": 6,
+      "lo": 11543,
+      "site_pass": true,
+      "static_upper": 11605
+    },
+    "110001": {
+      "hint": 6,
+      "lo": 11909,
+      "site_pass": true,
+      "static_upper": 11912
+    },
+    "110011": {
+      "hint": 5,
+      "lo": 14864,
+      "site_pass": true,
+      "static_upper": 14867
+    },
+    "110110": {
+      "hint": 0,
+      "lo": 14864,
+      "site_pass": false,
+      "static_upper": 16545
+    },
+    "110111": {
+      "hint": 0,
+      "lo": 17819,
+      "site_pass": true,
+      "static_upper": 17822
+    },
+    "111000": {
+      "hint": 7,
+      "lo": 11909,
+      "site_pass": true,
+      "static_upper": 11912
+    },
+    "111001": {
+      "hint": 3,
+      "lo": 14864,
+      "site_pass": true,
+      "static_upper": 14867
+    },
+    "111011": {
+      "hint": 3,
+      "lo": 17819,
+      "site_pass": true,
+      "static_upper": 17822
+    },
+    "111100": {
+      "hint": 4,
+      "lo": 14864,
+      "site_pass": true,
+      "static_upper": 14867
+    },
+    "111101": {
+      "hint": 1,
+      "lo": 17819,
+      "site_pass": true,
+      "static_upper": 17822
+    },
+    "111110": {
+      "hint": 2,
+      "lo": 17819,
+      "site_pass": true,
+      "static_upper": 17822
+    },
+    "111111": {
+      "hint": 0,
+      "lo": 20774,
+      "site_pass": true,
+      "static_upper": 20777
+    }
+  },
+  "captured_savings_lower": 0.9660958866840597,
+  "certified_image_passes": 10000,
+  "changed_baseline_cycle_fraction": 0.07700905617940834,
+  "changed_site_fraction": 0.083775,
+  "changed_site_speedup": 1.1408884729880795,
+  "changed_sites": {
+    "fixed": 239440639,
+    "muted": 273175065,
+    "sites": 20106
+  },
+  "eight_order_over_fixed_upper": 1.0008984418059979,
+  "eight_order_sum_upper": 3516733226,
+  "eight_orders": [
+    "345012",
+    "235014",
+    "234015",
+    "125034",
+    "123045",
+    "045123",
+    "015234",
+    "012345"
+  ],
+  "fixed_to_oracle_speedup_upper": 1.0003370562838856,
+  "images_with_local_miss": 9,
+  "missed_supports": {
+    "100110": 2,
+    "101100": 3,
+    "110110": 5
+  },
+  "muted_to_oracle_speedup_upper": 1.0099414569773517,
+  "reduction": 0.009509858840938112,
+  "rtl_ticks": {
+    "fixed": 3513576482,
+    "lo": 3512392608,
+    "muted": 3547310908,
+    "static": 3513576482
+  },
+  "scope": "Post hoc H3, observed supports, minimum stores. Static comparator is analytical only.",
+  "static_banks": [
+    {
+      "entries": 8,
+      "fewest_late_sites": 10,
+      "one_bank": [
+        "000111",
+        "001101",
+        "001110",
+        "011001",
+        "011100",
+        "100011",
+        "110001",
+        "111000"
+      ],
+      "optimal_triple_sets": 1,
+      "tables_examined": 125970
+    },
+    {
+      "entries": 9,
+      "fewest_late_sites": 3,
+      "one_bank": [
+        "000111",
+        "001101",
+        "001110",
+        "011001",
+        "011100",
+        "100011",
+        "100110",
+        "110001",
+        "111000"
+      ],
+      "optimal_triple_sets": 1,
+      "tables_examined": 167960
+    },
+    {
+      "entries": 10,
+      "fewest_late_sites": 0,
+      "one_bank": [
+        "000111",
+        "001101",
+        "001110",
+        "011001",
+        "011100",
+        "100011",
+        "100110",
+        "101100",
+        "110001",
+        "111000"
+      ],
+      "optimal_triple_sets": 1,
+      "tables_examined": 184756
+    }
+  ],
+  "support_count": 36,
+  "total_cycles_saved": 33734426,
+  "total_speedup": 1.0096011645606182,
+  "worst_image_vs_opt_upper": 1.0104924400055486
+}

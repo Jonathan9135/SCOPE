@@ -1,0 +1,5 @@
+arm,wall_s,global_stage_s,ip_solve_ms,ip_ms,gp_loop_ms,solver_ms,global_hpwl_dbu,legal_hpwl_dbu,legal
+native,9.41,7.64,,,,,545940436,620461612,true
+ext-cpu,9.97,7.96,2295.35,2556.83,5307.71,7951.28,541800090,618480104,true
+fold,12.49,9.94,3099.63,3453.42,5429.86,9917.90,541800090,618480104,true
+graph,12.90,9.61,2445.33,2883.94,5777.86,9577.78,541800090,618480104,true
