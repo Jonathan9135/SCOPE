@@ -1,5 +1,7 @@
 # SCOPE
 
+**English** · [简体中文](README.zh-CN.md)
+
 **SCOPE: Identifying and Resolving GPU Warp Scheduling Conflicts through Minimal Hardware Observations**  
 Release of 30 December 2026 · [Claim-to-code index](CLAIMS.md) · [Inputs and attribution](NOTICE.md)
 
